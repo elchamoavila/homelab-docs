@@ -51,10 +51,10 @@ My goal is to learn as much as I can about systems administration.
 
 | Date       | What Changed                                                                                    |
 | ---------- | ----------------------------------------------------------------------------------------------- |
-| 2026-3-23  | Repo created, installed and configured Proxmox                                                  |
-| 2026-3-24  | Created new VM and installed Ubuntu Server                                                      |
-| 2026-4-3   | Setup SSH for Proxmox and Ubuntu VM, ssh hardened on both. Did post-install setup for Ubuntu VM |
-| 2026-4-7   | Installed Windows Server 2022 VM                                                                |
-| 2026-9-4   | Installed and Setup FreeBSD                                                                     |
+| 2026-03-23 | Repo created, installed and configured Proxmox                                                  |
+| 2026-03-24 | Created new VM and installed Ubuntu Server                                                      |
+| 2026-04-03 | Setup SSH for Proxmox and Ubuntu VM, ssh hardened on both. Did post-install setup for Ubuntu VM |
+| 2026-04-07 | Installed Windows Server 2022 VM                                                                |
+| 2026-09-04 | Installed and Setup FreeBSD                                                                     |
 | 2026-12-17 | Repository Cleanup                                                                              |
 
