@@ -34,7 +34,7 @@ The terminal returned with ``Active: active (running)``. Don't gotta tell me twi
 
 ### Step 2: Set Static IP Address
 
-First, I ran ``ip addr show`` in the Ubuntu console to see what IP address it was using. It returned ``192.168.1.138``. As mention in the installation documentation of this VM, I want to set that to ``192.168.1.2``.
+First, I ran ``ip addr show`` in the Ubuntu console to see what IP address it was using. It returned ``192.168.1.138``. As mentioned in the installation documentation of this VM, I want to set that to ``192.168.1.2``.
 
 I checked to see what is in ``/etc/netplan/`` and saw that the only file was ``50-cloud-init.yaml``. Google searches told me that even if I edit that file, cloud=init
 
@@ -79,7 +79,7 @@ Cool! I will restart the machine and see if it sticks.
 
 ### Step 3: Setup SSH
 
-#### Step 2.1: Check if SSH is installed and running on Ubuntu VM
+#### Step 3.1: Check if SSH is installed and running on Ubuntu VM
 In the Proxmox Web Gui, in the Ubuntu VM console, I checked to see if ssh was already installed and running:
 ```
 systemctl status ssh
@@ -92,7 +92,7 @@ I checked to see if I could ssh into the Ubuntu VM from my laptop by running the
 ```
 Success!
 
-#### Step 2.2: Copy keys over to Ubuntu VM from Laptop
+#### Step 3.2: Copy keys over to Ubuntu VM from Laptop
 From my laptop:
 ```
 ❯ ssh-copy-id alejandro@192.168.1.2
@@ -103,7 +103,7 @@ Afterward, I checked to see if I could ssh from my laptop without a password:
 ```
 Success!
 
-#### Step 2.3: SSH Harden Ubuntu VM
+#### Step 3.3: SSH Harden Ubuntu VM
 I edited ``/etc/ssh/sshd_config`` and set the following settings:
 ```
 PasswordAuthentication no
@@ -123,7 +123,7 @@ systemctl status fail2ban
 ```
 Success!
 
-#### Step 2.4: Edit ssh config on Laptop
+#### Step 3.4: Edit ssh config on Laptop
 On my laptop, I added the following to ``~/.ssh/config``:
 ```
 Host ubuntu-vm

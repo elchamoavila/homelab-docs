@@ -39,7 +39,7 @@ ssh root@192.168.1.1
 ```
 Success! SSH is working.
 
-### 2. Add public key to Proxmox
+### 3. Add public key to Proxmox
 
 ```
 alejandro@sanaa in  ~ 
@@ -68,7 +68,7 @@ Last login: Fri Apr  3 15:59:05 2026 from 192.168.1.91
 root@pve:~# 
 ```
 
-### 3. Disable Password Authentication and Enable Additional SSH Hardening
+### 4. Disable Password Authentication and Enable Additional SSH Hardening
 
 Firstly, I installed vim on Proxmox, because I prefer it over nano.
 ```
@@ -110,7 +110,7 @@ root@pve:~#
 ```
 Success!
 
-In Proxmox, in installed fail2ban:
+In Proxmox, installed fail2ban:
 ```
 root@pve:~# apt install fail2ban
 ```
@@ -136,7 +136,7 @@ Apr 03 16:24:20 pve fail2ban-server[10007]: Server ready
 ```
 That's something new that I learned today! I didn't know that ``apt install`` automatically enables and starts services on Debian. So nothing else to do there!
 
-### 4. Set up ssh config file on Laptop
+### 5. Set up ssh config file on Laptop
 In my laptop, I created the ssh config file at ``~/.ssh/config``, as I didn't have one already, and added this to that file:
 ```
 Host proxmox
@@ -170,4 +170,4 @@ I'm also really happy about this ssh config file.
 I'll have to do this all again for the Debian VM, so it's nice to get some practice in this. I'll be sure to make that documentation more concise, unless something unexpected comes up.
 
 # Next Steps
-- [Windows Server WM Install](05-windows-server-2022-vm-install.md)
+- [Windows Server VM Install](05-windows-server-2022-vm-install.md)

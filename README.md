@@ -16,10 +16,10 @@ My goal is to learn as much as I can about systems administration.
 
 ## Environment
 
-| Component    | Details              |
-|--------------|----------------------|
-| Hypervisor   | Proxmox VE           |
-| Hardware     | Dell OptiPlex 3050 USFF / Intel Core i5-7500 / 2.70GHz / 16 GB RAM / 250 GB SSD |
+| Host    | Role                    | Hardware                                                              | OS / Software                              |
+| ------- | ----------------------- | --------------------------------------------------------------------- | ------------------------------------------ |
+| `pve`   | Hypervisor (main lab)   | Dell OptiPlex 3050 USFF / Intel Core i5-7500 / 16 GB RAM / 250 GB SSD | Proxmox VE 9.1                             |
+| `sanaa` | Workstation + local VMs | Acer laptop / AMD Ryzen 5 7520U / 16 GB RAM / 500 GB SSD              | NixOS with QEMU/KVM, libvirt, virt-manager |
 
 ## Journal
 
@@ -35,6 +35,7 @@ My goal is to learn as much as I can about systems administration.
 ### FreeBSD VM
 - [FreeBSD Installation and DHCP Reservation](./freebsd-vm/01-installation-and-reservation.md)
 ### Windows Server VM
+- Coming soon: Active Directory Setup
 ---
 
 ## Roadmap
@@ -48,10 +49,12 @@ My goal is to learn as much as I can about systems administration.
 
 ## Change log
 
-| Date      | What Changed |
-|-----------|--------------|
-| 2026-3-23 | Repo created, installed and configured Proxmox |
-| 2026-3-24 | Created new VM and installed Ubuntu Server |
-| 2026-4-3  | Setup SSH for Proxmox and Ubuntu VM, ssh hardened on both. Did post-install setup for Ubuntu VM |
-| 2026-4-7 | Installed Windows Server 2022 VM |
+| Date       | What Changed                                                                                    |
+| ---------- | ----------------------------------------------------------------------------------------------- |
+| 2026-3-23  | Repo created, installed and configured Proxmox                                                  |
+| 2026-3-24  | Created new VM and installed Ubuntu Server                                                      |
+| 2026-4-3   | Setup SSH for Proxmox and Ubuntu VM, ssh hardened on both. Did post-install setup for Ubuntu VM |
+| 2026-4-7   | Installed Windows Server 2022 VM                                                                |
+| 2026-9-4   | Installed and Setup FreeBSD                                                                     |
+| 2026-12-17 | Repository Cleanup                                                                              |
 
