@@ -6,7 +6,7 @@ The objective is to set up SSH on the Proxmox machine so I can ssh into it from 
 ## Steps
 
 ### 1. Generate an SSH Key
-I actually already have one, since I am using Github, but I created it in the past by running this script on my laptop: 
+I actually already have one, since I am using GitHub, but I created it in the past by running this script on my laptop: 
 ``ssh-keygen -t ed25519 -C "user@machine"``
 
 ### 2. Check if ssh is enabled in Proxmox
@@ -33,7 +33,7 @@ Apr 03 15:30:53 pve sshd[866]: Server listening on :: port 22.
 Apr 03 15:30:53 pve systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
 Apr 03 15:33:27 pve sshd-session[1510]: Connection closed by 192.168.1.91 port 45208 [preauth]
 ```
-Seems to be enabled and running. I checked to see if I could ssh into proxmox with the password set during installation by running:
+Seems to be enabled and running. I checked to see if I could ssh into Proxmox with the password set during installation by running:
 ```
 ssh root@192.168.1.1
 ```
@@ -68,9 +68,9 @@ Last login: Fri Apr  3 15:59:05 2026 from 192.168.1.91
 root@pve:~# 
 ```
 
-### 3. Disable Password Authentication and Enable Addional SSH Hardening
+### 3. Disable Password Authentication and Enable Additional SSH Hardening
 
-Firstly, I installed vim on Proxmox so I dont have to stumble with nano.
+Firstly, I installed vim on Proxmox, because I prefer it over nano.
 ```
 root@pve:~# apt install vim
 ```
@@ -110,7 +110,7 @@ root@pve:~#
 ```
 Success!
 
-In proxmox, in installed fail2ban:
+In Proxmox, in installed fail2ban:
 ```
 root@pve:~# apt install fail2ban
 ```
@@ -134,7 +134,7 @@ Press RETURN to continue
 Apr 03 16:24:20 pve systemd[1]: Started fail2ban.service - Fail2Ban Service.
 Apr 03 16:24:20 pve fail2ban-server[10007]: Server ready
 ```
-Thats something new that I learned today! I didn't know that ``apt install`` automatically enables and starts services in Debian. So nothing else to do there!
+That's something new that I learned today! I didn't know that ``apt install`` automatically enables and starts services on Debian. So nothing else to do there!
 
 ### 4. Set up ssh config file on Laptop
 In my laptop, I created the ssh config file at ``~/.ssh/config``, as I didn't have one already, and added this to that file:
@@ -165,9 +165,9 @@ Success! This is actually the first time i've ever set up an ssh config file. Wh
 
 As just mentioned I didn't know that ``apt install`` automatically enables and starts services. Is that default on Debian and Ubuntu? I think when I was on Arch, you had to enable services manually after installing.
 
-I'm also really happy about this ssh config file. I kind of feel dumb for not knowing about that!
+I'm also really happy about this ssh config file.
 
 I'll have to do this all again for the Debian VM, so it's nice to get some practice in this. I'll be sure to make that documentation more concise, unless something unexpected comes up.
 
 # Next Steps
-- [Windows Server WM Install](./05-windows-server-vm-install.md)
+- [Windows Server WM Install](05-windows-server-2022-vm-install.md)

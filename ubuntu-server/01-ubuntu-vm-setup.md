@@ -34,7 +34,7 @@ The terminal returned with ``Active: active (running)``. Don't gotta tell me twi
 
 ### Step 2: Set Static IP Address
 
-First, I ran ``ip addr show`` in the Ubuntu console to see what IP address it was using. It returned ``192.186.1.138``. As mention in the installation documentation of this VM, I want to set that to ``192.186.1.2``.
+First, I ran ``ip addr show`` in the Ubuntu console to see what IP address it was using. It returned ``192.168.1.138``. As mention in the installation documentation of this VM, I want to set that to ``192.168.1.2``.
 
 I checked to see what is in ``/etc/netplan/`` and saw that the only file was ``50-cloud-init.yaml``. Google searches told me that even if I edit that file, cloud=init
 
@@ -97,7 +97,7 @@ From my laptop:
 ```
 ❯ ssh-copy-id alejandro@192.168.1.2
 ```
-Afterwards, I checked to see if I could ssh from my laptop without a password:
+Afterward, I checked to see if I could ssh from my laptop without a password:
 ```
 ❯ ssh alejandro@192.168.1.2
 ```
@@ -138,11 +138,11 @@ Now all I need to do to ssh into the Ubuntu Server VM is:
 Nice.
 
 ## Gotchas / Lessons Learned
-I definately want to learn more about cloud-init and netplan and how that all works. I wonder how cloud-init is meant to work in a cloud deployment.
+I definitely want to learn more about cloud-init and netplan and how that all works. I wonder how cloud-init is meant to work in a cloud deployment.
 
 ## Next Steps
 
-[Ubuntu VM DCHP Reservation Config](./02-ubuntu-vm-dhcp-config.md)
+[Ubuntu VM DHCP Reservation Config](./02-ubuntu-vm-dhcp-config.md)
 
 ## References
 - https://www.youtube.com/watch?v=lFzWDJcRsqo 

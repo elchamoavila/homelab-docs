@@ -5,6 +5,15 @@
 Hello! My name is Alejandro Chavez, and this is the documentation of my journey with my homelab.
 My goal is to learn as much as I can about systems administration.
 
+## Skills Demonstrated
+
+- **Virtualization:** Proxmox VE installed on bare metal; KVM/QEMU VMs with VirtIO drivers and QEMU guest agent; libvirt/virt-manager on NixOS
+- **Linux administration:** Ubuntu Server 24.04, Debian (Proxmox host), FreeBSD 15; systemd services, apt repositories and updates
+- **Networking:** IP addressing plan, static IPs with netplan, DHCP reservations (home router and libvirt), NAT virtual networks
+- **Security:** SSH key-only authentication (ed25519), root login limited to keys, idle-session timeouts, fail2ban, restricted file permissions
+- **Windows:** Windows Server 2022 installed on KVM with VirtIO storage and guest tools
+- **Documentation:** Step-by-step runbooks with commands, real output, and lessons learned, kept in Git
+
 ## Environment
 
 | Component    | Details              |
@@ -19,7 +28,7 @@ My goal is to learn as much as I can about systems administration.
 - [Proxmox Post-Install Config](./proxmox/02-post-install-config.md)
 - [Ubuntu Server VM Install](./proxmox/03-ubuntu-server-vm-install.md)
 - [SSH setup for Proxmox](./proxmox/04-ssh-setup-in-proxmox.md)
-- [Windows Server VM Install](./proxmox/05-windows-server-vm-install.md)
+- [Windows Server VM Install](05-windows-server-2022-vm-install.md)
 ### Ubuntu Server VM
 - [Ubuntu VM Post-install Config and Setup](./ubuntu-server/01-ubuntu-vm-setup.md)
 - [Ubuntu VM DHCP Reservation Config](./ubuntu-server/02-ubuntu-vm-dhcp-config.md)

@@ -8,7 +8,7 @@ The objective is to change the static IP from manually being set up by the Ubunt
 ### Step 1: Reserve the IP on DHCP/Router
 
 I have an AT&T router. In my browser, I went to 192.168.1.254, and went to 'Home Network' > 'IP Allocation'.
-With a terminal window next to my browser window, I sshed into the ubuntu server vm and ran ``> ip link show ens18`` to get MAC address of the VM. In the browser, I used that MAC address to know which device to allocate 192.168.1.2.
+With a terminal window next to my browser window, I SSH'd into the Ubuntu server VM and ran ``> ip link show ens18`` to get MAC address of the VM. In the browser, I used that MAC address to know which device to allocate 192.168.1.2.
 
 ### Step 2: Update Netplan Config
 
@@ -18,7 +18,7 @@ network:
   config: disabled
 ```
 
-...to continue diabling cloud-init.
+...to continue disabling cloud-init.
 
 I originally created this file ``/etc/netplan/01-static.yaml`` to manually set the IP of this device by writing this in it:
 ```
@@ -53,7 +53,7 @@ I ran:
 sudo netplan apply
 ```
 
-Still successfully sshed in, didn't get kicked off.
+Still successfully SSH'ed in, didn't get kicked off.
 
 I ran ``ip addr show ens18`` and got this:
 ```

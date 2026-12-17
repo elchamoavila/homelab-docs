@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "proxmox/05-windows-server-2022-vm-install.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "05-windows-server-2022-vm-install"
             }
           }
         ]
@@ -187,13 +187,15 @@
   },
   "active": "9f414a648dff7043",
   "lastOpenFiles": [
-    "proxmox/01-installation.md",
     "README.md",
-    "proxmox/04-ssh-setup-in-proxmox.md",
-    "freebsd-vm/01-installation-and-reservation.md",
-    "freebsd-vm",
+    "proxmox/05-windows-server-2022-vm-install.md",
     "ubuntu-server/01-ubuntu-vm-setup.md",
+    "ubuntu-server/02-ubuntu-vm-dhcp-config.md",
+    "proxmox/04-ssh-setup-in-proxmox.md",
     "proxmox/03-ubuntu-server-vm-install.md",
-    "ubuntu-server/02-ubuntu-vm-dhcp-config.md"
+    "proxmox/02-post-install-config.md",
+    "freebsd-vm/01-installation-and-reservation.md",
+    "proxmox/01-installation.md",
+    "freebsd-vm"
   ]
 }
