@@ -28,7 +28,7 @@ My goal is to learn as much as I can about systems administration.
 - [Proxmox Post-Install Config](./proxmox/02-post-install-config.md)
 - [Ubuntu Server VM Install](./proxmox/03-ubuntu-server-vm-install.md)
 - [SSH setup for Proxmox](./proxmox/04-ssh-setup-in-proxmox.md)
-- [Windows Server VM Install](05-windows-server-2022-vm-install.md)
+- [Windows Server VM Install](./proxmox/05-windows-server-2022-vm-install.md)
 ### Ubuntu Server VM
 - [Ubuntu VM Post-install Config and Setup](./ubuntu-server/01-ubuntu-vm-setup.md)
 - [Ubuntu VM DHCP Reservation Config](./ubuntu-server/02-ubuntu-vm-dhcp-config.md)
